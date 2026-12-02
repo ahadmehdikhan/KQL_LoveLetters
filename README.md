@@ -19,14 +19,6 @@ kql-queries/
 └── Azure-Monitor/
 └── Performance/
 
-## Featured Queries
-
-| Query Name | Platform | Data Tables | Description |
-| :--- | :--- | :--- | :--- |
-| [Brute Force Followed by Success](./Microsoft-Sentinel/Threat-Hunting/brute-force-success.kql) | Sentinel | `SigninLogs` | Identifies multiple failed logins followed by a successful sign-in. |
-| [Suspicious PowerShell Execution](./Defender-XDR/Endpoint/encoded-powershell.kql) | Defender XDR | `DeviceProcessEvents` | Detects encoded or obfuscated PowerShell commands on endpoints. |
-| [Inbound Phishing URL Clicks](./Defender-XDR/Email-Collaboration/phishing-url-clicks.kql) | Defender XDR | `UrlClickEvents` | Tracks users who clicked URLs later flagged as malicious. |
-
 
 ## Disclaimer
 
