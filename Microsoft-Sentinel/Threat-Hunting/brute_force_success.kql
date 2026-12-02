@@ -1,0 +1,9 @@
+SigninLogs
+| where TimeGenerated > ago(24h)
+| summarize 
+    Failed=countif(ResultType != "0"), 
+    successful=countif(ResultType == "0"),
+    FirstSeen=min(TimeGenerated), 
+    LastSeen=max(TimeGenerated)
+    by UserPrincipalName, IPAddress
+| where Failed > 5 and successful > 0

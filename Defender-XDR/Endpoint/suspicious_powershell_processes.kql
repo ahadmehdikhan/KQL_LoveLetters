@@ -1,0 +1,13 @@
+DeviceProcessEvents
+| where Timestamp > ago(24h)
+| where FileName in~ (
+    "powershell.exe"
+    "pwsh.exe"
+)
+| project Timestamp, 
+        DeviceName, 
+        AccountName, 
+        FileName, 
+        ProcessCommandLine, 
+        InitiatingProcessFileName
+| Order by Timestamp desc
